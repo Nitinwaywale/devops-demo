@@ -1,11 +1,11 @@
-name: sharing the output between steps and jobs
+name: sharing steps jobs output
 on: push
 jobs:
   jobs-first:
     runs-on: ubuntu-latest
     steps:
-      - name: sharing the output between steps
+      - name: step-one
         id: step1
         run: echo "version=0.0.1 >> $GITHUB_OUTPUT"
-      - name: displaying the version in steps2
-        run: echo "display output ${{ steps.step1.outputs.version}}"  
+      - name: step-two
+        run: echo "display output ${{ steps.step1.outputs.version }}"  
