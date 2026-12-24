@@ -6,5 +6,5 @@ jobs:
     steps:
       - name: shown the workflow context
         run: |
-        echo "checking the workflow owner ${{ github.actor }}"
-        echo "checking the repostory name ${{ github.repository }}"
+          echo "checking the workflow owner ${{ github.actor }}"
+          echo "checking the repostory name ${{ github.repository }}"
