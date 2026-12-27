@@ -2,7 +2,7 @@ name: sharing jobs output
 on: push
 jobs:
   first_jobs:
-    firstjobsopt: 
+    outputs: 
       firstversion: ${{ steps.steps1.outputs.version}}
     runs-on: ubuntu-latest
     steps:
