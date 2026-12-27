@@ -1,4 +1,4 @@
-name: sharing steps jobs output
+name: sharing steps output
 on: push
 jobs:
   jobs-first:
