@@ -14,5 +14,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
         - name: Deploy the App
-          run:  echo "we are deploying the app with version number ${{ needs.first_jobs.outputs.firstversion}}"          
+          run:  echo "we are deploying the app with version number ${{ needs.first_jobs.outputs.firstversion }}"          
     
