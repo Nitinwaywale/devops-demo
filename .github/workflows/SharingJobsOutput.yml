@@ -3,7 +3,7 @@ on: push
 jobs:
   first_jobs:
     outputs: 
-      firstversion: ${{ steps.steps1.outputs.version}}
+      firstversion: ${{ steps.steps1.outputs.version }}
     runs-on: ubuntu-latest
     steps:
         - name: build step
